@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEI CHEN ＆ YI PIN — 2027.03.13 Wedding Editorial</title>
+
+  <!-- Google Fonts: Cormorant Garamond, Noto Serif TC, Inter & Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cobalt: '#1849C6',
+            cobaltDark: '#103596',
+            burnt: '#D95326',
+            ivory: '#F6F3EB',
+            mist: '#FCFBF8',
+            warmBeige: '#D4A373',
+            mutedSage: '#8DA399',
+            greyBlue: '#6E859E',
+            ink: '#1E232B'
+          },
+          fontFamily: {
+            serifEn: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            serifTc: ['"Noto Serif TC"', 'serif'],
+            sansUi: ['"Inter"', 'sans-serif'],
+            monoUi: ['"Space Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Paper Texture & Editorial Grain */
+    body {
+      background-color: #F6F3EB;
+      color: #1E232B;
+      font-family: 'Noto Serif TC', serif;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle Vintage Paper Noise & Halftone Dots Overlay */
+    .paper-texture::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.35;
+      background-image: radial-gradient(#1849C6 0.45px, transparent 0.45px), radial-gradient(#D95326 0.45px, #F6F3EB 0.45px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      mix-blend-mode: multiply;
+    }
+
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 49;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Editorial Typography Utilities */
+    .editorial-title {
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: -0.03em;
+      line-height: 0.85;
+    }
+
+    .couple-name-nowrap {
+      white-space: nowrap;
+    }
+
+    .location-nowrap {
+      white-space: nowrap;
+    }
+
+    /* Vertical Japanese/Chinese Editorial Text */
+    .writing-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+    }
+
+    /* Custom Soft Shadow for Countdown & V-Cards */
+    .editorial-card {
+      background: rgba(252, 251, 248, 0.92);
+      box-shadow: 0 12px 32px -8px rgba(24, 73, 198, 0.08), 0 4px 12px -2px rgba(30, 35, 43, 0.04);
+      border: 1px solid rgba(24, 73, 198, 0.14);
+    }
+
+    /* Custom Accordion Transition */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* Custom Form Focus & Radio/Select Styling */
+    .editorial-input {
+      background-color: #FCFBF8;
+      border: 1px solid rgba(24, 73, 198, 0.25);
+      transition: all 0.2s ease;
+    }
+    .editorial-input:focus {
+      outline: none;
+      border-color: #1849C6;
+      box-shadow: 0 0 0 3px rgba(24, 73, 198, 0.1);
+    }
+  </style>
+</head>
+<body class="paper-texture antialiased selection:bg-cobalt selection:text-mist">
+  <div class="noise-overlay"></div>
+
+  <!-- 02. STICKY GLASSMORPHISM NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-40 transition-all duration-300">
+    <nav class="mx-auto max-w-6xl px-3 sm:px-6 pt-2.5 sm:pt-4">
+      <div class="backdrop-blur-md bg-mist/75 border border-cobalt/15 rounded-full px-4 sm:px-7 py-2.5 sm:py-3 shadow-sm flex items-center justify-between gap-2">
+        <!-- Issue Tag -->
+        <a href="#hero" class="flex items-center gap-2 group shrink-0">
+          <span class="inline-block w-2 h-2 rounded-full bg-burnt group-hover:scale-125 transition-transform"></span>
+          <span class="font-monoUi text-[10px] sm:text-xs tracking-widest text-cobalt font-bold uppercase">VOL.2027</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <ul class="flex items-center gap-3 sm:gap-7 text-[11px] sm:text-xs font-medium tracking-wider">
+          <li>
+            <a href="#about" class="text-ink/80 hover:text-cobalt transition-colors py-1 flex flex-col sm:flex-row items-center sm:gap-1.5">
+              <span>關於我們</span>
+              <span class="font-sansUi text-[9px] sm:text-[10px] text-greyBlue uppercase">ABOUT</span>
+            </a>
+          </li>
+          <li>
+            <a href="#details" class="text-ink/80 hover:text-cobalt transition-colors py-1 flex flex-col sm:flex-row items-center sm:gap-1.5">
+              <span>婚禮詳情</span>
+              <span class="font-sansUi text-[9px] sm:text-[10px] text-greyBlue uppercase">DETAILS</span>
+            </a>
+          </li>
+          <li>
+            <a href="#dresscode" class="text-ink/80 hover:text-cobalt transition-colors py-1 flex flex-col sm:flex-row items-center sm:gap-1.5">
+              <span>著裝建議</span>
+              <span class="font-sansUi text-[9px] sm:text-[10px] text-greyBlue uppercase">DRESS CODE</span>
+            </a>
+          </li>
+          <li>
+            <a href="#attendance" class="bg-cobalt text-mist hover:bg-burnt transition-colors px-3 sm:px-4 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm">
+              <span>出席回覆</span>
+              <span class="hidden md:inline font-sansUi text-[10px] opacity-85 uppercase">ATTENDANCE</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 01. FULL SCREEN HERO SECTION (Japanese Retro Editorial Cover) -->
+  <section id="hero" class="relative min-h-screen w-full flex flex-col justify-between pt-20 pb-8 px-4 sm:px-8 lg:px-12 overflow-hidden border-b border-cobalt/15">
+    
+    <!-- Background Editorial Image: High Clarity & Prominence -->
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://i.postimg.cc/nrhyQPqB/Pink-Modern-Ice-Cream-Presentation.png" 
+        alt="WEI CHEN & YI PIN Wedding Cover" 
+        referrerpolicy="no-referrer"
+        onerror="this.onerror=null; this.src='https://placehold.co/1600x1000/F6F3EB/1849C6?text=WEI+CHEN+%26+YI+PIN';"
+        class="w-full h-full object-cover object-center opacity-90 sm:opacity-95"
+      />
+      <!-- Top & Bottom Editorial Fade so Masthead Sits Cleanly Above Faces -->
+      <div class="absolute inset-0 bg-gradient-to-b from-ivory/95 via-ivory/25 via-40% to-ivory/85"></div>
+    </div>
+
+    <!-- Corner Registration Crosshairs (+) -->
+    <span class="hidden sm:block absolute top-24 left-6 font-monoUi text-cobalt/75 text-sm select-none z-10">+</span>
+    <span class="hidden sm:block absolute top-24 right-6 font-monoUi text-cobalt/75 text-sm select-none z-10">+</span>
+    <span class="hidden sm:block absolute bottom-6 left-6 font-monoUi text-cobalt/75 text-sm select-none z-10">+</span>
+    <span class="hidden sm:block absolute bottom-6 right-6 font-monoUi text-cobalt/75 text-sm select-none z-10">+</span>
+
+    <!-- TOP MAGAZINE MASTHEAD: COUPLE NAME ABOVE GIANT WEDDING TITLE (NO OVERLAP) -->
+    <div class="relative z-10 max-w-6xl mx-auto w-full pt-2 sm:pt-4">
+      <!-- Top Micro Metadata Row -->
+      <div class="flex items-center justify-between text-[10px] sm:text-xs font-monoUi text-cobalt tracking-widest uppercase mb-3 sm:mb-4 px-1">
+        <span class="bg-mist/80 backdrop-blur-xs px-2 py-0.5 rounded">SPECIAL ISSUE NO. 0313</span>
+        <span class="hidden sm:inline bg-mist/80 backdrop-blur-xs px-2 py-0.5 rounded">TAINAN, TAIWAN — 23°00'N 120°08'E</span>
+        <span class="text-burnt font-bold bg-mist/80 backdrop-blur-xs px-2 py-0.5 rounded">SAT. 2027.03.13</span>
+      </div>
+
+      <!-- Editorial Title Stack: Single-Line Couple Name Above Giant WEDDING -->
+      <div class="flex flex-col items-center justify-center select-none space-y-1.5 sm:space-y-2">
+        <!-- Couple Name Strictly Single Line Above WEDDING -->
+        <div class="w-full flex justify-center px-2">
+          <div class="bg-mist/90 backdrop-blur-sm border border-cobalt/25 px-4 sm:px-6 py-1 sm:py-1.5 rounded-full shadow-sm">
+            <p class="couple-name-nowrap font-serifEn italic font-semibold text-ink text-[clamp(0.95rem,3.8vw,2rem)] tracking-[0.14em] sm:tracking-[0.2em] leading-none">
+              WEI CHEN <span class="text-burnt not-italic font-normal mx-1">＆</span> YI PIN
+            </p>
+          </div>
+        </div>
+
+        <!-- Giant Cobalt Serif Main Title Above Portrait -->
+        <h1 class="editorial-title font-bold italic text-cobalt text-[13.5vw] sm:text-[11vw] lg:text-[132px] tracking-tighter text-center w-full drop-shadow-[0_2px_10px_rgba(252,251,248,0.9)]">
+          WEDDING
+        </h1>
+      </div>
+    </div>
+
+    <!-- CENTER OPEN SPACE FOR PHOTO VISIBILITY (UNOBSTRUCTED COUPLE PORTRAIT) -->
+    <div class="relative z-10 max-w-6xl mx-auto w-full my-auto py-28 sm:py-36 pointer-events-none" aria-hidden="true"></div>
+
+    <!-- BOTTOM MAGAZINE FOOTER: SOUL SLOGAN, BARCODE & Y2K PIXEL GRID -->
+    <div class="relative z-10 max-w-6xl mx-auto w-full pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-cobalt/15">
+      <!-- Soul Slogan Pill -->
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-burnt text-mist font-serifEn italic text-sm">“</span>
+        <p class="font-serifTc font-semibold text-ink text-sm sm:text-base tracking-widest">
+          人生來都來了，就玩個夠吧
+        </p>
+      </div>
+
+      <!-- Editorial Stamp & Barcode Graphic -->
+      <div class="flex items-center gap-4">
+        <div class="bg-cobalt text-mist px-3 py-1.5 rounded-md font-sansUi text-[8px] sm:text-[9px] leading-tight tracking-wider uppercase max-w-[185px]">
+          TOGETHER WITH OUR FAMILIES, WE JOYFULLY INVITE YOU TO CELEBRATE OUR DAY.
+        </div>
+
+        <!-- Custom SVG Barcode -->
+        <div class="flex flex-col items-center">
+          <svg class="w-16 h-8 text-cobalt" viewBox="0 0 80 36" fill="currentColor">
+            <rect x="2" y="0" width="3" height="30" />
+            <rect x="7" y="0" width="1.5" height="30" />
+            <rect x="11" y="0" width="4" height="30" />
+            <rect x="18" y="0" width="1.5" height="30" />
+            <rect x="22" y="0" width="2.5" height="30" />
+            <rect x="28" y="0" width="5" height="30" />
+            <rect x="36" y="0" width="1.5" height="30" />
+            <rect x="40" y="0" width="3" height="30" />
+            <rect x="46" y="0" width="2" height="30" />
+            <rect x="51" y="0" width="4.5" height="30" />
+            <rect x="58" y="0" width="1.5" height="30" />
+            <rect x="63" y="0" width="3" height="30" />
+            <rect x="69" y="0" width="2" height="30" />
+            <rect x="74" y="0" width="4" height="30" />
+          </svg>
+          <span class="font-monoUi text-[8px] text-cobalt tracking-widest mt-0.5">WC2027+YP0313</span>
+        </div>
+
+        <!-- Mini Y2K Pixel Cluster -->
+        <div class="hidden sm:grid grid-cols-4 gap-0.5 w-8 h-8 opacity-85" aria-hidden="true">
+          <span class="bg-cobalt rounded-[1px]"></span>
+          <span class="bg-transparent"></span>
+          <span class="bg-burnt rounded-[1px]"></span>
+          <span class="bg-cobalt/40 rounded-[1px]"></span>
+          <span class="bg-transparent"></span>
+          <span class="bg-cobalt rounded-[1px]"></span>
+          <span class="bg-cobalt/70 rounded-[1px]"></span>
+          <span class="bg-transparent"></span>
+          <span class="bg-burnt/80 rounded-[1px]"></span>
+          <span class="bg-cobalt/30 rounded-[1px]"></span>
+          <span class="bg-cobalt rounded-[1px]"></span>
+          <span class="bg-cobalt rounded-[1px]"></span>
+          <span class="bg-cobalt rounded-[1px]"></span>
+          <span class="bg-transparent"></span>
+          <span class="bg-warmBeige rounded-[1px]"></span>
+          <span class="bg-cobalt/60 rounded-[1px]"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. COUNTDOWN SECTION (Editorial Serif Cards) -->
+  <section id="countdown" class="relative py-16 sm:py-24 px-4 sm:px-8 border-b border-cobalt/15">
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Editorial Header -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cobalt/10 text-cobalt font-monoUi text-[11px] tracking-widest uppercase mb-4">
+        <span>SAVE THE DATE</span>
+        <span>•</span>
+        <span>UTC+8</span>
+      </div>
+
+      <h2 class="font-serifEn italic text-3xl sm:text-5xl text-cobalt font-semibold tracking-tight">
+        Counting Down
+      </h2>
+      <p class="mt-2 font-serifTc text-sm sm:text-base text-ink/80 tracking-wider">
+        2027 年 3 月 13 日（星期六）下午 15:00 賓客入席
+      </p>
+
+      <!-- Countdown Cards Grid -->
+      <div id="countdown-grid" class="mt-8 sm:mt-12 grid grid-cols-4 gap-2.5 sm:gap-5 max-w-2xl mx-auto">
+        <!-- Days -->
+        <div class="editorial-card rounded-2xl p-3 sm:p-6 flex flex-col items-center justify-center relative overflow-hidden">
+          <span class="absolute top-2 right-2.5 font-monoUi text-[9px] text-burnt/70">01</span>
+          <span id="cd-days" class="font-serifEn font-bold text-3xl sm:text-6xl text-cobalt leading-none tabular-nums">000</span>
+          <div class="w-[1px] h-3.5 sm:h-5 bg-cobalt/25 my-2 sm:my-3"></div>
+          <span class="font-sansUi text-[10px] sm:text-xs tracking-[0.2em] text-ink/70 uppercase">DAYS</span>
+          <span class="font-serifTc text-[11px] text-greyBlue mt-0.5">天</span>
+        </div>
+
+        <!-- Hours -->
+        <div class="editorial-card rounded-2xl p-3 sm:p-6 flex flex-col items-center justify-center relative overflow-hidden">
+          <span class="absolute top-2 right-2.5 font-monoUi text-[9px] text-burnt/70">02</span>
+          <span id="cd-hours" class="font-serifEn font-bold text-3xl sm:text-6xl text-cobalt leading-none tabular-nums">00</span>
+          <div class="w-[1px] h-3.5 sm:h-5 bg-cobalt/25 my-2 sm:my-3"></div>
+          <span class="font-sansUi text-[10px] sm:text-xs tracking-[0.2em] text-ink/70 uppercase">HOURS</span>
+          <span class="font-serifTc text-[11px] text-greyBlue mt-0.5">時</span>
+        </div>
+
+        <!-- Minutes -->
+        <div class="editorial-card rounded-2xl p-3 sm:p-6 flex flex-col items-center justify-center relative overflow-hidden">
+          <span class="absolute top-2 right-2.5 font-monoUi text-[9px] text-burnt/70">03</span>
+          <span id="cd-minutes" class="font-serifEn font-bold text-3xl sm:text-6xl text-cobalt leading-none tabular-nums">00</span>
+          <div class="w-[1px] h-3.5 sm:h-5 bg-cobalt/25 my-2 sm:my-3"></div>
+          <span class="font-sansUi text-[10px] sm:text-xs tracking-[0.2em] text-ink/70 uppercase">MINS</span>
+          <span class="font-serifTc text-[11px] text-greyBlue mt-0.5">分</span>
+        </div>
+
+        <!-- Seconds -->
+        <div class="editorial-card rounded-2xl p-3 sm:p-6 flex flex-col items-center justify-center relative overflow-hidden">
+          <span class="absolute top-2 right-2.5 font-monoUi text-[9px] text-burnt/70">04</span>
+          <span id="cd-seconds" class="font-serifEn font-bold text-3xl sm:text-6xl text-burnt leading-none tabular-nums">00</span>
+          <div class="w-[1px] h-3.5 sm:h-5 bg-burnt/30 my-2 sm:my-3"></div>
+          <span class="font-sansUi text-[10px] sm:text-xs tracking-[0.2em] text-ink/70 uppercase">SECS</span>
+          <span class="font-serifTc text-[11px] text-greyBlue mt-0.5">秒</span>
+        </div>
+      </div>
+
+      <!-- Zero / Wedding Day Celebration Message (Hidden until countdown completes) -->
+      <div id="countdown-complete" class="hidden mt-8 editorial-card rounded-2xl p-6 sm:p-8 max-w-xl mx-auto border-burnt/40">
+        <p class="font-serifEn italic text-2xl sm:text-3xl text-burnt font-semibold">Today is the Day!</p>
+        <p class="mt-2 font-serifTc text-base sm:text-lg text-ink">
+          歡迎來到 WEI CHEN ＆ YI PIN 的婚禮現場！<br />人生來都來了，今天就一起玩個夠吧！
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. ABOUT US SECTION (Japanese Zine Feature) -->
+  <section id="about" class="relative py-16 sm:py-24 px-4 sm:px-8 border-b border-cobalt/15">
+    <div class="max-w-4xl mx-auto">
+      <div class="space-y-6">
+        <!-- Editorial Zine Note -->
+        <div class="flex items-center gap-3">
+          <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">CHAPTER 01</span>
+          <span class="h-[1px] w-12 bg-cobalt/30"></span>
+          <span class="font-sansUi text-xs text-greyBlue uppercase tracking-widest">ABOUT US</span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <h2 class="font-serifEn text-4xl sm:text-5xl font-semibold text-cobalt leading-tight">
+            Two Souls, <br />
+            <span class="italic font-normal text-ink">One Playful Journey.</span>
+          </h2>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-mutedSage/20 text-ink font-serifTc text-xs">自由・浪漫</span>
+            <span class="px-3 py-1 rounded-full border border-cobalt/25 text-cobalt font-monoUi text-[10px]">ISSUE #01</span>
+          </div>
+        </div>
+
+        <div class="editorial-card rounded-3xl p-6 sm:p-10 relative">
+          <!-- Hand-drawn Star Doodle -->
+          <svg class="w-8 h-8 text-burnt absolute -top-4 -right-3 rotate-12" viewBox="0 0 40 40" fill="currentColor">
+            <path d="M20 2 L24 15 L37 19 L24 23 L20 36 L16 23 L3 19 L16 15 Z" />
+          </svg>
+
+          <p class="couple-name-nowrap font-serifEn italic text-xl sm:text-2xl text-cobalt font-semibold mb-4">
+            WEI CHEN ＆ YI PIN
+          </p>
+
+          <blockquote class="border-l-2 border-burnt pl-4 py-1 my-5">
+            <p class="font-serifTc font-bold text-lg sm:text-2xl text-ink tracking-wide">
+              「人生來都來了，就玩個夠吧」
+            </p>
+          </blockquote>
+
+          <p class="font-serifTc text-sm sm:text-base text-ink/80 leading-relaxed">
+            不喜歡一成不變的劇本，也不追求制式隆重的排場。對我們而言，婚禮更像是一場把生命中最重要的人通通聚集在一起的午後派對。有陽光、有微風、有笑聲，還有最真實的我們。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. WEDDING DETAILS SECTION (Vertical V-Card Design) -->
+  <section id="details" class="relative py-16 sm:py-24 px-4 sm:px-8 border-b border-cobalt/15">
+    <div class="max-w-5xl mx-auto">
+      <!-- Section Header -->
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <div class="flex items-center justify-center gap-3 mb-3">
+          <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">CHAPTER 02</span>
+          <span class="h-[1px] w-8 bg-cobalt/30"></span>
+          <span class="font-sansUi text-xs text-greyBlue uppercase tracking-widest">WEDDING DETAILS</span>
+        </div>
+        <h2 class="font-serifEn text-4xl sm:text-5xl font-semibold text-cobalt">
+          Time <span class="italic font-normal text-ink">&amp;</span> Place
+        </h2>
+        <p class="mt-2 font-serifTc text-sm text-ink/75">
+          誠摯邀請您準時蒞臨，與我們共享這段美好的午後與夜晚
+        </p>
+      </div>
+
+      <!-- Vertical V-Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- V-Card 1: Date & Venue -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-t-4 border-t-cobalt">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-monoUi text-xs text-cobalt font-bold tracking-widest">V-CARD 01</span>
+              <span class="px-3 py-1 rounded-full bg-cobalt/10 text-cobalt font-sansUi text-[10px] font-semibold tracking-wider uppercase">
+                DATE &amp; VENUE
+              </span>
+            </div>
+
+            <h3 class="font-serifEn italic text-2xl sm:text-3xl text-ink font-semibold mb-1">
+              Date &amp; Location
+            </h3>
+            <p class="font-serifTc text-xs text-greyBlue mb-6">日期與婚禮場地</p>
+
+            <div class="space-y-5">
+              <div>
+                <p class="font-sansUi text-[10px] tracking-widest text-burnt uppercase font-semibold">DATE 日期</p>
+                <p class="font-serifTc font-bold text-lg text-ink mt-1">
+                  2027 年 3 月 13 日（星期六）
+                </p>
+              </div>
+
+              <div class="h-[1px] w-full bg-cobalt/10"></div>
+
+              <div>
+                <p class="font-sansUi text-[10px] tracking-widest text-burnt uppercase font-semibold">VENUE 地點</p>
+                <p class="location-nowrap font-serifTc font-bold text-xl text-cobalt mt-1">
+                  南人旅人民宿
+                </p>
+                <p class="font-serifTc text-xs sm:text-sm text-ink/85 mt-2 leading-relaxed">
+                  <span class="location-nowrap inline-block">709 臺南市安南區四草里</span><span class="location-nowrap inline-block">北汕尾一路530巷50號</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-cobalt/10 flex items-center justify-between text-[11px] font-monoUi text-greyBlue">
+            <span>TAINAN, ANNAN</span>
+            <a href="https://maps.google.com/?q=709臺南市安南區四草里北汕尾一路530巷50號" target="_blank" rel="noopener noreferrer" class="text-cobalt hover:text-burnt underline underline-offset-4 font-sansUi font-medium">
+              開啟地圖 MAP ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- V-Card 2: Ceremony -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-t-4 border-t-burnt">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">V-CARD 02</span>
+              <span class="px-3 py-1 rounded-full bg-burnt/10 text-burnt font-sansUi text-[10px] font-semibold tracking-wider uppercase">
+                CEREMONY
+              </span>
+            </div>
+
+            <h3 class="font-serifEn italic text-2xl sm:text-3xl text-ink font-semibold mb-1">
+              Outdoor Ceremony
+            </h3>
+            <p class="font-serifTc text-xs text-greyBlue mb-6">戶外證婚儀式</p>
+
+            <div class="space-y-5">
+              <div class="bg-ivory/80 rounded-2xl p-4 border border-burnt/15">
+                <p class="font-sansUi text-[10px] tracking-widest text-greyBlue uppercase">DOORS OPEN 開放入席</p>
+                <p class="font-serifEn font-bold text-3xl text-ink mt-1">15:00</p>
+                <p class="font-serifTc text-xs text-ink/70 mt-1">歡迎提早抵達享用迎賓點心與拍照</p>
+              </div>
+
+              <div class="bg-burnt/5 rounded-2xl p-4 border border-burnt/25">
+                <p class="font-sansUi text-[10px] tracking-widest text-burnt uppercase font-semibold">CEREMONY 正式證婚</p>
+                <p class="font-serifEn font-bold text-3xl text-burnt mt-1">16:00</p>
+                <p class="font-serifTc text-xs text-ink/80 mt-1">在陽光與微風見證下交換誓言</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-burnt/15 flex items-center justify-between text-[11px] font-monoUi text-greyBlue">
+            <span>OUTDOOR LAWN</span>
+            <span class="text-burnt font-semibold">15:00 — 17:00</span>
+          </div>
+        </div>
+
+        <!-- V-Card 3: Dinner -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-t-4 border-t-mutedSage">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-monoUi text-xs text-cobalt font-bold tracking-widest">V-CARD 03</span>
+              <span class="px-3 py-1 rounded-full bg-mutedSage/25 text-ink font-sansUi text-[10px] font-semibold tracking-wider uppercase">
+                DINNER
+              </span>
+            </div>
+
+            <h3 class="font-serifEn italic text-2xl sm:text-3xl text-ink font-semibold mb-1">
+              Evening Banquet
+            </h3>
+            <p class="font-serifTc text-xs text-greyBlue mb-6">晚宴派對時刻</p>
+
+            <div class="space-y-5">
+              <div class="bg-ivory/80 rounded-2xl p-4 border border-mutedSage/30">
+                <p class="font-sansUi text-[10px] tracking-widest text-greyBlue uppercase">DOORS OPEN 開放入席</p>
+                <p class="font-serifEn font-bold text-3xl text-ink mt-1">17:00</p>
+                <p class="font-serifTc text-xs text-ink/70 mt-1">晚宴席次入座與自由交流</p>
+              </div>
+
+              <div class="bg-mutedSage/15 rounded-2xl p-4 border border-mutedSage/40">
+                <p class="font-sansUi text-[10px] tracking-widest text-cobalt uppercase font-semibold">DINNER 晚宴開始</p>
+                <p class="font-serifEn font-bold text-3xl text-cobalt mt-1">18:00</p>
+                <p class="font-serifTc text-xs text-ink/80 mt-1">美酒佳餚與音樂，盡情享受夜晚</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-mutedSage/25 flex items-center justify-between text-[11px] font-monoUi text-greyBlue">
+            <span>RECEPTION PARTY</span>
+            <span class="text-cobalt font-semibold">17:00 — 21:00</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. DRESS CODE SECTION (Single Clean Section with 3 Circular Swatches Only) -->
+  <section id="dresscode" class="relative py-16 sm:py-24 px-4 sm:px-8 border-b border-cobalt/15">
+    <div class="max-w-5xl mx-auto">
+      <!-- Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">CHAPTER 03</span>
+            <span class="h-[1px] w-8 bg-cobalt/30"></span>
+            <span class="font-sansUi text-xs text-greyBlue uppercase tracking-widest">DRESS CODE</span>
+          </div>
+          <h2 class="font-serifEn text-4xl sm:text-5xl font-semibold text-cobalt tracking-tight">
+            THREE COLORS, <span class="italic font-normal text-ink">ONE DAY.</span>
+          </h2>
+        </div>
+        <p class="font-serifTc text-sm text-ink/80 max-w-md">
+          邀請大家以大地與純粹色調妝點這一天，無論正裝或休閒穿搭，自在有型就是最好的風格。
+        </p>
+      </div>
+
+      <!-- 3 Circular Color Swatch Cards (No Illustrations, No Duplicates) -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Swatch 1: OATMEAL -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center group hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-full flex justify-between items-center mb-4">
+            <span class="font-monoUi text-[10px] text-ink/50 tracking-widest">SWATCH 01</span>
+            <span class="font-monoUi text-[10px] text-ink/50">#E5DCCB</span>
+          </div>
+          <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#E5DCCB] border-2 border-ink/10 shadow-inner my-3 group-hover:scale-105 transition-transform duration-300"></div>
+          <div class="pt-4">
+            <h3 class="font-serifTc font-bold text-lg text-ink">燕麥奶茶</h3>
+            <p class="font-serifEn italic text-xl text-cobalt font-semibold tracking-wide mt-0.5">OATMEAL</p>
+            <span class="inline-block mt-2 font-sansUi text-[11px] text-greyBlue">柔和・溫潤</span>
+          </div>
+        </div>
+
+        <!-- Swatch 2: ONYX -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center group hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-full flex justify-between items-center mb-4">
+            <span class="font-monoUi text-[10px] text-ink/50 tracking-widest">SWATCH 02</span>
+            <span class="font-monoUi text-[10px] text-ink/50">#1D1E20</span>
+          </div>
+          <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#1D1E20] border-2 border-ink/15 shadow-inner my-3 group-hover:scale-105 transition-transform duration-300"></div>
+          <div class="pt-4">
+            <h3 class="font-serifTc font-bold text-lg text-ink">黑色</h3>
+            <p class="font-serifEn italic text-xl text-cobalt font-semibold tracking-wide mt-0.5">ONYX</p>
+            <span class="inline-block mt-2 font-sansUi text-[11px] text-greyBlue">俐落・經典</span>
+          </div>
+        </div>
+
+        <!-- Swatch 3: KHAKI -->
+        <div class="editorial-card rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center group hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-full flex justify-between items-center mb-4">
+            <span class="font-monoUi text-[10px] text-ink/50 tracking-widest">SWATCH 03</span>
+            <span class="font-monoUi text-[10px] text-ink/50">#B69F7D</span>
+          </div>
+          <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#B69F7D] border-2 border-ink/10 shadow-inner my-3 group-hover:scale-105 transition-transform duration-300"></div>
+          <div class="pt-4">
+            <h3 class="font-serifTc font-bold text-lg text-ink">卡其色</h3>
+            <p class="font-serifEn italic text-xl text-cobalt font-semibold tracking-wide mt-0.5">KHAKI</p>
+            <span class="inline-block mt-2 font-sansUi text-[11px] text-greyBlue">率性・自然</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. TRANSPORTATION SECTION (Collapsible Accordion - Default Closed) -->
+  <section id="transportation" class="relative py-16 sm:py-24 px-4 sm:px-8 border-b border-cobalt/15">
+    <div class="max-w-3xl mx-auto">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">CHAPTER 04</span>
+        <span class="h-[1px] w-8 bg-cobalt/30"></span>
+        <span class="font-sansUi text-xs text-greyBlue uppercase tracking-widest">TRANSPORTATION</span>
+      </div>
+      <h2 class="font-serifEn text-3xl sm:text-5xl font-semibold text-cobalt mb-8">
+        Getting <span class="italic font-normal text-ink">There</span>
+      </h2>
+
+      <!-- Accordion Item (Default Collapsed) -->
+      <div class="editorial-card rounded-3xl overflow-hidden">
+        <button 
+          type="button" 
+          id="transport-toggle" 
+          aria-expanded="false"
+          aria-controls="transport-panel"
+          class="w-full p-5 sm:p-7 flex items-center justify-between text-left hover:bg-cobalt/5 transition-colors focus:outline-none"
+        >
+          <div class="flex items-center gap-3.5 sm:gap-4">
+            <span class="w-10 h-10 rounded-full bg-cobalt text-mist flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="font-serifTc font-bold text-base sm:text-xl text-ink">
+                交通指引與場地位置資訊
+              </h3>
+              <p class="font-sansUi text-xs text-greyBlue mt-0.5">點擊展開查看場地地址與地圖導航</p>
+            </div>
+          </div>
+
+          <!-- Direction Arrow Icon -->
+          <span id="transport-arrow" class="w-9 h-9 rounded-full border border-cobalt/25 flex items-center justify-center text-cobalt transition-transform duration-300 shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </span>
+        </button>
+
+        <!-- Collapsible Content -->
+        <div id="transport-panel" class="accordion-content">
+          <div class="accordion-inner">
+            <div class="px-5 sm:px-7 pb-6 sm:pb-8 pt-2 border-t border-cobalt/10 space-y-5">
+              <div class="bg-ivory/90 rounded-2xl p-4 sm:p-5 border border-cobalt/15">
+                <p class="font-sansUi text-[10px] tracking-widest text-burnt uppercase font-semibold">DESTINATION 婚禮場地</p>
+                <p class="location-nowrap font-serifTc font-bold text-lg text-cobalt mt-1">
+                  南人旅人民宿
+                </p>
+                <p class="font-serifTc text-sm text-ink mt-1.5 leading-relaxed">
+                  地址：<span class="location-nowrap inline-block">709 臺南市安南區四草里</span><span class="location-nowrap inline-block">北汕尾一路530巷50號</span>
+                </p>
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                <p class="font-serifTc text-xs sm:text-sm text-ink/75">
+                  ※ 若有停車需求，請於下方出席回函中勾選填寫，以利統計安排。
+                </p>
+                <a 
+                  href="https://maps.google.com/?q=709臺南市安南區四草里北汕尾一路530巷50號" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-cobalt text-mist hover:bg-burnt transition-colors font-sansUi text-xs font-medium shrink-0"
+                >
+                  <span>開啟 Google 地圖導航</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. ATTENDANCE FORM SECTION (Hidden Iframe Google Forms Submission) -->
+  <section id="attendance" class="relative py-16 sm:py-24 px-4 sm:px-8">
+    <div class="max-w-3xl mx-auto">
+      <!-- Form Header (Strictly NO RSVP word) -->
+      <div class="text-center mb-10 sm:mb-12">
+        <div class="flex items-center justify-center gap-3 mb-3">
+          <span class="font-monoUi text-xs text-burnt font-bold tracking-widest">CHAPTER 05</span>
+          <span class="h-[1px] w-8 bg-cobalt/30"></span>
+          <span class="font-sansUi text-xs text-greyBlue uppercase tracking-widest">LET US KNOW.</span>
+        </div>
+        <h2 class="font-serifTc font-bold text-3xl sm:text-4xl text-cobalt tracking-wide">
+          回覆我們｜出席回函
+        </h2>
+        <p class="font-serifEn italic text-xl sm:text-2xl text-burnt mt-1">
+          LET US KNOW.
+        </p>
+        <p class="mt-3 font-serifTc text-xs sm:text-sm text-ink/75">
+          請填寫以下資訊，讓我們為您保留專屬席次與餐點安排
+        </p>
+      </div>
+
+      <!-- Hidden Iframe for Silent Google Forms Submission -->
+      <iframe name="hidden_google_form_iframe" id="hidden_google_form_iframe" class="hidden" title="Hidden Submission Target"></iframe>
+
+      <!-- Editorial Form Container -->
+      <div class="editorial-card rounded-3xl p-6 sm:p-10 relative">
+        <form 
+          id="wedding-attendance-form"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSfHlo0nGx31qPPkWf7Ndl7GeFSlMJL6eP_jTSCcnEeLvR3I-A/formResponse" 
+          method="POST" 
+          target="hidden_google_form_iframe"
+          class="space-y-7"
+        >
+          <!-- Q1. 請問您的大名 (entry.2047345391) -->
+          <div class="space-y-2">
+            <label for="q1-name" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q1.</span>請問您的大名 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Your name</span>
+            </label>
+            <input 
+              type="text" 
+              id="q1-name" 
+              name="entry.2047345391" 
+              required 
+              autocomplete="name"
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+            />
+          </div>
+
+          <!-- Q2. 與新人的關係 (entry.1339287923) -->
+          <fieldset class="space-y-2.5">
+            <legend class="font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q2.</span>與新人的關係 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Are you Wang's friend or Pin's friend?</span>
+            </legend>
+            <div class="grid grid-cols-1 gap-2.5 pt-1">
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.1339287923" value="偉丞的親友 Wang's friend" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">偉丞的親友 <span class="font-sansUi text-xs text-greyBlue ml-1">Wang's friend</span></span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.1339287923" value="怡頻的親友 Pin's friend" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">怡頻的親友 <span class="font-sansUi text-xs text-greyBlue ml-1">Pin's friend</span></span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.1339287923" value="雙方共同朋友 Mutual friends" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">雙方共同朋友 <span class="font-sansUi text-xs text-greyBlue ml-1">Mutual friends</span></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Q3. 是否會出席婚宴 (entry.1336036681) -->
+          <fieldset class="space-y-2.5">
+            <legend class="font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q3.</span>是否會出席婚宴 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Will you attend our wedding?</span>
+            </legend>
+            <div class="grid grid-cols-1 gap-2.5 pt-1">
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.1336036681" value="當然，一定到! Yes, I am delighted to attend😀" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">當然，一定到！ <span class="font-sansUi text-xs text-greyBlue ml-1">Absolutely!</span></span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.1336036681" value="無法參加，下次見面先罰三杯 Sorry, can't make it!" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">無法參加，下次見面先罰三杯 <span class="font-sansUi text-xs text-greyBlue ml-1">Sorry, can't make it!</span></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Q4. 是否會出席證婚儀式 (entry.636764805) -->
+          <fieldset class="space-y-2.5">
+            <legend class="font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q4.</span>是否會出席證婚儀式 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Will you attend our wedding ceremony?</span>
+            </legend>
+            <div class="grid grid-cols-1 gap-2.5 pt-1">
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.636764805" value="當然，一定到! Yes, I am delighted to attend😀" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">當然，一定到！ <span class="font-sansUi text-xs text-greyBlue ml-1">Absolutely!</span></span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.636764805" value="無法參加，但晚上一定到！ Can't make it to the ceremony, but I'll be there for the reception!" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">無法參加，但晚上一定到！ <span class="font-sansUi text-xs text-greyBlue ml-1">Can't make it to the ceremony, but I'll be there for the reception!</span></span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-cobalt/20 bg-mist/80 hover:border-cobalt cursor-pointer transition-colors">
+                <input type="radio" name="entry.636764805" value="無法參加，下次見面再罰三杯 Sorry, can't make it!" required class="w-4 h-4 accent-[#1849C6]" />
+                <span class="font-serifTc text-sm text-ink">無法參加，下次見面再罰三杯 <span class="font-sansUi text-xs text-greyBlue ml-1">Sorry, can't make it!</span></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Q5. 您的聯絡電話 (entry.1766251007) -->
+          <div class="space-y-2">
+            <label for="q5-phone" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q5.</span>您的聯絡電話 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Your phone number</span>
+            </label>
+            <input 
+              type="tel" 
+              id="q5-phone" 
+              name="entry.1766251007" 
+              required 
+              autocomplete="tel"
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+            />
+          </div>
+
+          <!-- Q6. 出席人數 (entry.1188616045 - 提交時同步格式化為 Google 表單選項「X位」) -->
+          <div class="space-y-2">
+            <label for="q6-attendees" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q6.</span>出席人數 <span class="text-burnt">*</span>
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Number of attendees</span>
+            </label>
+            <input 
+              type="number" 
+              id="q6-attendees" 
+              min="0" 
+              step="1" 
+              required
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+            />
+            <input type="hidden" id="q6-attendees-formatted" name="entry.1188616045" />
+          </div>
+
+          <!-- Q7 & Q8. 汽車與機車停車位 (獨立分開統計) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <!-- Q7. 汽車停車位 (entry.1031487484) -->
+            <div class="space-y-2">
+              <label for="q7-car" class="block font-serifTc font-bold text-base text-ink">
+                <span class="font-monoUi text-burnt mr-1.5">Q7.</span>當天是否會自行開車前往？需要幾個汽車停車位？ <span class="text-burnt">*</span>
+                <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">How many cars will need parking?</span>
+              </label>
+              <p class="font-serifTc text-xs text-ink/70">請填寫需要的汽車停車位數量，若不需要請填 0。</p>
+              <input 
+                type="number" 
+                id="q7-car" 
+                name="entry.1031487484" 
+                min="0" 
+                step="1" 
+                required
+                class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+              />
+            </div>
+
+            <!-- Q8. 機車停車位 (entry.1150131146) -->
+            <div class="space-y-2">
+              <label for="q8-moto" class="block font-serifTc font-bold text-base text-ink">
+                <span class="font-monoUi text-burnt mr-1.5">Q8.</span>當天是否會騎機車前往？需要幾個機車停車位？ <span class="text-burnt">*</span>
+                <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">How many motorcycles will need parking?</span>
+              </label>
+              <p class="font-serifTc text-xs text-ink/70">請填寫需要的機車停車位數量，若不需要請填 0。</p>
+              <input 
+                type="number" 
+                id="q8-moto" 
+                name="entry.1150131146" 
+                min="0" 
+                step="1" 
+                required
+                class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+              />
+            </div>
+          </div>
+
+          <!-- Q9, Q10, Q11. 兒童座椅、素食需求、住宿需求人數 -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <!-- Q9. 兒童座椅 (entry.630238932) -->
+            <div class="space-y-2 flex flex-col justify-between">
+              <div>
+                <label for="q9-chair" class="block font-serifTc font-bold text-base text-ink">
+                  <span class="font-monoUi text-burnt mr-1.5">Q9.</span>需要幾張兒童座椅？ <span class="text-burnt">*</span>
+                  <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">How many kids' chairs are needed?</span>
+                </label>
+              </div>
+              <input 
+                type="number" 
+                id="q9-chair" 
+                name="entry.630238932" 
+                min="0" 
+                step="1" 
+                required
+                class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+              />
+            </div>
+
+            <!-- Q10. 素食需求人數 (entry.1535829381) -->
+            <div class="space-y-2 flex flex-col justify-between">
+              <div>
+                <label for="q10-veg" class="block font-serifTc font-bold text-base text-ink">
+                  <span class="font-monoUi text-burnt mr-1.5">Q10.</span>素食需求人數 <span class="text-burnt">*</span>
+                  <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">How many guests need vegetarian meals?</span>
+                </label>
+                <p class="font-serifTc text-xs text-ink/70 mt-1">若無素食需求，請填 0。</p>
+              </div>
+              <input 
+                type="number" 
+                id="q10-veg" 
+                name="entry.1535829381" 
+                min="0" 
+                step="1" 
+                required
+                class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+              />
+            </div>
+
+            <!-- Q11. 住宿需求人數 (entry.1075495047) -->
+            <div class="space-y-2 flex flex-col justify-between">
+              <div>
+                <label for="q11-accom-count" class="block font-serifTc font-bold text-base text-ink">
+                  <span class="font-monoUi text-burnt mr-1.5">Q11.</span>住宿需求人數 <span class="text-burnt">*</span>
+                  <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">How many guests need accommodation?</span>
+                </label>
+                <p class="font-serifTc text-xs text-ink/70 mt-1">若無住宿需求，請填 0。</p>
+              </div>
+              <input 
+                type="number" 
+                id="q11-accom-count" 
+                name="entry.1075495047" 
+                min="0" 
+                step="1" 
+                required
+                class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+              />
+            </div>
+          </div>
+
+          <!-- Q12. 住宿需求名單 (entry.1989147603) -->
+          <div class="space-y-2">
+            <label for="q12-accom-list" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q12.</span>住宿需求名單
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Accommodation Guest List</span>
+            </label>
+            <p class="font-serifTc text-xs text-ink/70">請填寫需要住宿的賓客姓名，以利後續安排。</p>
+            <textarea 
+              id="q12-accom-list" 
+              name="entry.1989147603" 
+              rows="2"
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink resize-y"
+            ></textarea>
+          </div>
+
+          <!-- Q13. 電子喜帖寄送 Email (entry.1521896031) -->
+          <div class="space-y-2">
+            <label for="q13-email" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q13.</span>電子喜帖寄送 Email
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Email for sending digital wedding invitation</span>
+            </label>
+            <input 
+              type="email" 
+              id="q13-email" 
+              name="entry.1521896031" 
+              autocomplete="email"
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink"
+            />
+          </div>
+
+          <!-- Q14. 有什麼話想跟我們說嗎？ (entry.1716942766) -->
+          <div class="space-y-2">
+            <label for="q14-message" class="block font-serifTc font-bold text-base text-ink">
+              <span class="font-monoUi text-burnt mr-1.5">Q14.</span>有什麼話想跟我們說嗎？
+              <span class="block font-sansUi text-xs font-normal text-greyBlue mt-0.5">Message to us</span>
+            </label>
+            <p class="font-serifTc text-xs text-ink/70">可填寫祝福、備註或其他想告訴新人的話。</p>
+            <textarea 
+              id="q14-message" 
+              name="entry.1716942766" 
+              rows="3"
+              class="editorial-input w-full rounded-xl px-4 py-3 text-sm text-ink resize-y"
+            ></textarea>
+          </div>
+
+          <!-- Pre-Submission Confirmation Box (Hidden until review step) -->
+          <div id="confirm-review-box" class="hidden rounded-2xl p-5 bg-ivory border-2 border-cobalt/30 space-y-3">
+            <div class="flex items-center justify-between border-b border-cobalt/15 pb-2">
+              <p class="font-serifTc font-bold text-cobalt text-sm">請確認您的填寫內容：</p>
+              <span class="font-monoUi text-[10px] text-burnt uppercase">REVIEW &amp; CONFIRM</span>
+            </div>
+            <div id="confirm-summary-content" class="font-serifTc text-xs sm:text-sm text-ink/85 space-y-1.5 leading-relaxed"></div>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button 
+                type="button" 
+                id="confirm-edit-btn"
+                class="flex-1 py-2.5 px-4 rounded-full border border-cobalt text-cobalt hover:bg-cobalt/5 font-serifTc text-sm font-semibold transition-colors cursor-pointer"
+              >
+                返回修改
+              </button>
+              <button 
+                type="button" 
+                id="confirm-final-submit-btn"
+                class="flex-1 py-2.5 px-4 rounded-full bg-burnt hover:bg-cobalt text-mist font-serifTc text-sm font-bold transition-colors shadow-sm cursor-pointer"
+              >
+                確認無誤，正式送出
+              </button>
+            </div>
+          </div>
+
+          <!-- Validation / Status Feedback Banner -->
+          <div id="form-feedback" class="hidden rounded-2xl p-5 text-sm font-serifTc leading-relaxed"></div>
+
+          <!-- Submit Button (Chinese Text) -->
+          <div class="pt-2">
+            <button 
+              type="submit" 
+              id="submit-btn"
+              class="w-full py-4 px-6 rounded-full bg-cobalt hover:bg-burnt text-mist font-serifTc font-bold text-base tracking-widest transition-colors duration-300 shadow-md flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>送出回覆</span>
+              <span class="font-monoUi text-xs opacity-80">→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="py-12 px-4 sm:px-8 border-t border-cobalt/15 text-center">
+    <div class="max-w-4xl mx-auto space-y-3">
+      <p class="couple-name-nowrap font-serifEn italic text-2xl sm:text-3xl text-cobalt font-semibold">
+        WEI CHEN <span class="text-burnt not-italic font-normal">＆</span> YI PIN
+      </p>
+      <p class="font-serifTc text-xs sm:text-sm text-ink/75 tracking-widest">
+        「人生來都來了，就玩個夠吧」
+      </p>
+      <p class="font-monoUi text-[10px] text-greyBlue tracking-widest uppercase pt-2">
+        2027.03.13 SAT • TAINAN, TAIWAN • SPECIAL WEDDING EDITION
+      </p>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* -----------------------------------------------------------
+       * 1. REAL-TIME COUNTDOWN TO 2027/03/13 15:00 (UTC+8)
+       * ----------------------------------------------------------- */
+      const targetTimestamp = new Date('2027-03-13T15:00:00+08:00').getTime();
+      const daysEl = document.getElementById('cd-days');
+      const hoursEl = document.getElementById('cd-hours');
+      const minutesEl = document.getElementById('cd-minutes');
+      const secondsEl = document.getElementById('cd-seconds');
+      const gridEl = document.getElementById('countdown-grid');
+      const completeEl = document.getElementById('countdown-complete');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetTimestamp - now;
+
+        if (diff <= 0) {
+          if (gridEl) gridEl.classList.add('hidden');
+          if (completeEl) completeEl.classList.remove('hidden');
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / 1000 / 60) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        if (daysEl) daysEl.textContent = String(days).padStart(3, '0');
+        if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+        if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, '0');
+        if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /* -----------------------------------------------------------
+       * 2. TRANSPORTATION ACCORDION TOGGLE
+       * ----------------------------------------------------------- */
+      const transportToggle = document.getElementById('transport-toggle');
+      const transportPanel = document.getElementById('transport-panel');
+      const transportArrow = document.getElementById('transport-arrow');
+
+      if (transportToggle && transportPanel && transportArrow) {
+        transportToggle.addEventListener('click', () => {
+          const isOpen = transportPanel.classList.contains('open');
+          if (isOpen) {
+            transportPanel.classList.remove('open');
+            transportToggle.setAttribute('aria-expanded', 'false');
+            transportArrow.style.transform = 'rotate(0deg)';
+          } else {
+            transportPanel.classList.add('open');
+            transportToggle.setAttribute('aria-expanded', 'true');
+            transportArrow.style.transform = 'rotate(180deg)';
+          }
+        });
+      }
+
+      /* -----------------------------------------------------------
+       * 3. HIDDEN IFRAME GOOGLE FORMS SUBMISSION & FEEDBACK
+       * ----------------------------------------------------------- */
+      const form = document.getElementById('wedding-attendance-form');
+      const iframe = document.getElementById('hidden_google_form_iframe');
+      const feedbackEl = document.getElementById('form-feedback');
+      const submitBtn = document.getElementById('submit-btn');
+      const confirmBox = document.getElementById('confirm-review-box');
+      const confirmSummary = document.getElementById('confirm-summary-content');
+      const confirmEditBtn = document.getElementById('confirm-edit-btn');
+      const confirmFinalBtn = document.getElementById('confirm-final-submit-btn');
+      let isSubmitting = false;
+      let isConfirmed = false;
+
+      if (form && iframe) {
+        form.addEventListener('submit', (e) => {
+          // Enforce non-negative integer check on all number inputs
+          const numberInputs = form.querySelectorAll('input[type="number"]');
+          for (const numInput of numberInputs) {
+            const val = Number(numInput.value);
+            if (numInput.value === '' || isNaN(val) || val < 0 || !Number.isInteger(val)) {
+              e.preventDefault();
+              showFeedback('數字欄位僅接受 0 或正整數，請確認後再送出。', false);
+              numInput.focus();
+              return;
+            }
+          }
+
+          // Check Q11 accommodation count vs Q12 list correspondence
+          const accomCount = Number(document.getElementById('q11-accom-count')?.value || 0);
+          const accomList = (document.getElementById('q12-accom-list')?.value || '').trim();
+          if (accomCount > 0 && accomList === '') {
+            e.preventDefault();
+            showFeedback('您填寫了住宿需求人數（Q11），請於 Q12 填寫需要住宿的賓客姓名喔！', false);
+            document.getElementById('q12-accom-list')?.focus();
+            return;
+          }
+
+          // Basic HTML5 validity check
+          if (!form.checkValidity()) {
+            e.preventDefault();
+            showFeedback('請確認所有必填欄位（標示 * 號）皆已完整填寫。', false);
+            return;
+          }
+
+          // Step 1: Show confirmation summary before final dispatch
+          if (!isConfirmed) {
+            e.preventDefault();
+            if (feedbackEl) feedbackEl.classList.add('hidden');
+            const nameVal = document.getElementById('q1-name')?.value || '';
+            const relVal = form.querySelector('input[name="entry.1339287923"]:checked')?.value || '';
+            const dinnerVal = form.querySelector('input[name="entry.1336036681"]:checked')?.value || '';
+            const ceremonyVal = form.querySelector('input[name="entry.636764805"]:checked')?.value || '';
+            const phoneVal = document.getElementById('q5-phone')?.value || '';
+            const countVal = document.getElementById('q6-attendees')?.value || '0';
+            const carVal = document.getElementById('q7-car')?.value || '0';
+            const motoVal = document.getElementById('q8-moto')?.value || '0';
+            const chairVal = document.getElementById('q9-chair')?.value || '0';
+            const vegVal = document.getElementById('q10-veg')?.value || '0';
+
+            if (confirmSummary && confirmBox) {
+              confirmSummary.innerHTML = `
+                <p><strong>姓名：</strong>${escapeHtml(nameVal)}（${escapeHtml(relVal)}）</p>
+                <p><strong>婚宴出席：</strong>${escapeHtml(dinnerVal)}</p>
+                <p><strong>證婚儀式：</strong>${escapeHtml(ceremonyVal)}</p>
+                <p><strong>聯絡電話：</strong>${escapeHtml(phoneVal)} ｜ <strong>出席人數：</strong>${escapeHtml(countVal)} 位</p>
+                <p><strong>車位與需求：</strong>汽車 ${escapeHtml(carVal)} 位、機車 ${escapeHtml(motoVal)} 位、兒童座椅 ${escapeHtml(chairVal)} 張、素食 ${escapeHtml(vegVal)} 位、住宿 ${accomCount} 位</p>
+              `;
+              confirmBox.classList.remove('hidden');
+              if (submitBtn) submitBtn.classList.add('hidden');
+              confirmBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            return;
+          }
+
+          // Step 2: Sync formatted Q6 value ("X位") for Google Forms compatibility
+          const q6Raw = document.getElementById('q6-attendees')?.value || '0';
+          const q6Hidden = document.getElementById('q6-attendees-formatted');
+          if (q6Hidden) {
+            q6Hidden.value = `${q6Raw}位`;
+          }
+
+          // Ensure optional text fields send "無" instead of empty if Google Forms marks them required
+          const q12El = document.getElementById('q12-accom-list');
+          const q14El = document.getElementById('q14-message');
+          if (q12El && q12El.value.trim() === '') q12El.value = '無';
+          if (q14El && q14El.value.trim() === '') q14El.value = '無';
+
+          // Confirmed — proceed with Hidden Iframe Submission
+          isSubmitting = true;
+          if (confirmBox) confirmBox.classList.add('hidden');
+          if (submitBtn) {
+            submitBtn.classList.remove('hidden');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>資料傳送中...</span>';
+          }
+
+          // Fallback timeout in case iframe load event is suppressed by browser cross-origin policy
+          setTimeout(() => {
+            if (isSubmitting) {
+              handleSuccess();
+            }
+          }, 2200);
+        });
+
+        if (confirmEditBtn) {
+          confirmEditBtn.addEventListener('click', () => {
+            isConfirmed = false;
+            if (confirmBox) confirmBox.classList.add('hidden');
+            if (submitBtn) submitBtn.classList.remove('hidden');
+          });
+        }
+
+        if (confirmFinalBtn) {
+          confirmFinalBtn.addEventListener('click', () => {
+            isConfirmed = true;
+            form.requestSubmit();
+          });
+        }
+
+        iframe.addEventListener('load', () => {
+          if (isSubmitting) {
+            handleSuccess();
+          }
+        });
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function handleSuccess() {
+        isSubmitting = false;
+        isConfirmed = false;
+        showFeedback('✦ 已收到您的出席回函！感謝您的用心填寫，2027 年 3 月 13 日在台南「南人旅人民宿」，人生來都來了，我們一起玩個夠吧！', true);
+        if (form) form.reset();
+        if (submitBtn) {
+          submitBtn.classList.remove('hidden');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = '<span>送出回覆</span><span class="font-monoUi text-xs opacity-80">→</span>';
+        }
+      }
+
+      function showFeedback(message, isSuccess) {
+        if (!feedbackEl) return;
+        feedbackEl.classList.remove('hidden', 'bg-cobalt/10', 'text-cobalt', 'border-cobalt/30', 'bg-burnt/10', 'text-burnt', 'border-burnt/30');
+        feedbackEl.classList.add('border');
+        if (isSuccess) {
+          feedbackEl.classList.add('bg-cobalt/10', 'text-cobalt', 'border-cobalt/30');
+        } else {
+          feedbackEl.classList.add('bg-burnt/10', 'text-burnt', 'border-burnt/30');
+        }
+        feedbackEl.textContent = message;
+      }
+    });
+  </script>
+</body>
+</html>
